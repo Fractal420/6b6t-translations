@@ -7,94 +7,94 @@
     },
     "creator": {
       "creatorActivity": {
-        "connectionsByDomain": "Connections by domain",
-        "connectionsReportingEachAddressPerUtcDayLast60": "Connections reporting each address per UTC day, last 60 days.",
-        "dateUtc": "Date (UTC)",
-        "domain": "Domain",
-        "connections": "Connections",
-        "accounts": "Accounts",
-        "connectionTotalsCouldNotBeLoaded": "Connection totals could not be loaded.",
-        "noConnectionsReportedInTheLast60Days": "No connections reported in the last 60 days.",
-        "linkClicks": "Link clicks",
-        "clicksPerUtcDayLast60DaysAnalyticsOnly": "Clicks per UTC day, last 60 days. Analytics only.",
-        "clicks": "Clicks",
-        "clicksCouldNotBeLoaded": "Clicks could not be loaded.",
-        "noLinkClicksInTheLast60Days": "No link clicks in the last 60 days."
+        "connectionsByDomain": "Połączenia według domeny",
+        "connectionsReportingEachAddressPerUtcDayLast60": "Połączenia raportowane dla każdego adresu na dzień UTC, ostatnie 60 dni.",
+        "dateUtc": "Data (UTC)",
+        "domain": "Domena",
+        "connections": "Połączenia",
+        "accounts": "Konta",
+        "connectionTotalsCouldNotBeLoaded": "Nie udało się wczytać sum połączeń.",
+        "noConnectionsReportedInTheLast60Days": "Brak połączeń zgłoszonych w ciągu ostatnich 60 dni.",
+        "linkClicks": "Kliknięcia linku",
+        "clicksPerUtcDayLast60DaysAnalyticsOnly": "Kliknięcia na dzień UTC, ostatnie 60 dni. Tylko analityka.",
+        "clicks": "Kliknięcia",
+        "clicksCouldNotBeLoaded": "Kliknięcia nie mogły zostać załadowane.",
+        "noLinkClicksInTheLast60Days": "Brak kliknięć w linki w ciągu ostatnich 60 dni."
       },
       "creatorPayouts": {
-        "beingPrepared": "Being prepared",
+        "beingPrepared": "W przygotowaniu",
         "approved": "Zatwierdzone",
         "paid": "Opłacono",
-        "carriedForward": "Carried forward",
-        "payouts": "Payouts",
-        "monthlyStatementsByUtcCalendarMonthPaymentIsSent": "Monthly statements by UTC calendar month. Payment is sent manually.",
-        "monthUtc": "Month (UTC)",
+        "carriedForward": "Przeniesiono",
+        "payouts": "Wypłaty",
+        "monthlyStatementsByUtcCalendarMonthPaymentIsSent": "Miesięczne zestawienia według kalendarzowego miesiąca UTC. Płatność jest wysyłana ręcznie.",
+        "monthUtc": "Miesiąc (UTC)",
         "status": "Status",
         "amount": "Kwota",
-        "payoutsCouldNotBeLoaded": "Payouts could not be loaded.",
-        "noPayoutStatementsYet": "No payout statements yet."
+        "payoutsCouldNotBeLoaded": "Nie udało się załadować wypłat.",
+        "noPayoutStatementsYet": "Nie ma jeszcze żadnych zestawień wypłat."
       },
       "creatorRules": {
-        "howAttributionWorks": "How attribution works",
-        "aCreatorCodeEnteredAtCheckoutAlwaysWinsWithout": "A creator code entered at checkout always wins. Without a code, a purchase counts for you when the buyer&apos;s most recent connection before the purchase, no matter how long ago it was reported one of your domains. Matching domain purchases are credited automatically.",
-        "commissionsAreAvailableForManualMonthlyPayoutRefundsAnd": "Commissions are available for manual monthly payout. Refunds and chargebacks reduce the commission of the sale they belong to, or a later statement if the sale has already been paid.",
-        "purchasesYouMakeYourselfAndGiftsSentToYour": "Purchases you make yourself and gifts sent to your own account do not earn commission.",
-        "connectionsAreConnectionsReportingThisAddressTheMinecraftClient": "Connections are connections reporting this address. The Minecraft client supplies the address, so it does not prove a visit and can be spoofed.",
-        "linkClicksAreAnalyticsOnlyAndNeverEarnCommission": "Link clicks are analytics only and never earn commission.",
-        "buyerNamesAccountIdsEmailAddressesAndExactPurchase": "Buyer names, account IDs, email addresses and exact purchase times are never shown. Sales are listed by UTC day only."
+        "howAttributionWorks": "Jak działa przypisywanie",
+        "aCreatorCodeEnteredAtCheckoutAlwaysWinsWithout": "Kod twórcy wprowadzony podczas finalizacji transakcji ma zawsze pierwszeństwo. Jeśli kod nie został podany, zakup zostaje przypisany do Ciebie, o ile ostatnia interakcja kupującego przed dokonaniem transakcji – niezależnie od tego, jak dawno miała miejsce – była związana z jedną z Twoich domen. Zakupy dokonane w ramach powiązanych domen są przypisywane automatycznie.",
+        "commissionsAreAvailableForManualMonthlyPayoutRefundsAnd": "Prowizje można wypłacać ręcznie w trybie miesięcznym. Zwroty środków oraz obciążenia zwrotne (chargebacki) pomniejszają prowizję od danej sprzedaży – jeśli prowizja została już wypłacona, zostanie ona potrącona z kolejnego rozliczenia.",
+        "purchasesYouMakeYourselfAndGiftsSentToYour": "Zakupy, które robisz samodzielnie oraz prezenty wysłane na własne konto nie przynoszą prowizji.",
+        "connectionsAreConnectionsReportingThisAddressTheMinecraftClient": "Połączenia to połączenia zgłaszające ten adres. Klient Minecraft podaje adres, więc nie jest dowodem wizyty i może być sfałszowany.",
+        "linkClicksAreAnalyticsOnlyAndNeverEarnCommission": "Kliknięcia w linki służą wyłącznie analizie i nigdy nie przynoszą prowizji.",
+        "buyerNamesAccountIdsEmailAddressesAndExactPurchase": "Nazwy kupujących, identyfikatory kont, adresy email oraz dokładne czasy zakupu nigdy nie są wyświetlane. Sprzedaże są podawane wyłącznie według dnia w UTC."
       },
       "creatorSalesTable": {
-        "sales": "Sales",
-        "attributedPurchasesByUtcDayBuyerDetailsAreNever": "Attributed purchases by UTC day. Buyer details are never shown.",
-        "dateUtc": "Date (UTC)",
+        "sales": "Sprzedaż",
+        "attributedPurchasesByUtcDayBuyerDetailsAreNever": "Zakupy przypisane według dnia UTC. Szczegóły kupującego nigdy nie są wyświetlane.",
+        "dateUtc": "Data (UTC)",
         "rank": "Ranga",
         "source": "Źródło",
-        "gross": "Gross",
-        "refunds": "Refunds",
-        "commission": "Commission",
+        "gross": "Brutto",
+        "refunds": "Zwroty",
+        "commission": "Prowizja",
         "status": "Status",
-        "salesCouldNotBeLoadedTryAgainLater": "Sales could not be loaded. Try again later.",
-        "noAttributedSalesYet": "No attributed sales yet.",
+        "salesCouldNotBeLoadedTryAgainLater": "Nie udało się załadować sprzedaży. Spróbuj ponownie później.",
+        "noAttributedSalesYet": "Brak przypisanych sprzedaży.",
         "previous": "Poprzednia",
         "page": "Strona",
         "value1Value2": "{{value1}}{{value2}}",
         "next": "Następna"
       },
       "creatorSummary": {
-        "earnedThisMonth": "Earned this month",
-        "commissionRecordedThisUtcMonth": "Commission recorded this UTC month",
-        "onHold": "On hold",
-        "unpaidCommissionAvailableForManualPayout": "Unpaid commission available for manual payout",
-        "available": "Available",
-        "readyForTheNextStatement": "Ready for the next statement",
-        "carriedForward": "Carried forward",
-        "unpaidBalanceCarriedToTheNextManualPayment": "Unpaid balance carried to the next manual payment",
-        "lifetimePaid": "Lifetime paid",
-        "totalOfPaidStatements": "Total of paid statements",
-        "earningsSummary": "Earnings summary"
+        "earnedThisMonth": "Zarobiono w tym miesiącu",
+        "commissionRecordedThisUtcMonth": "Prowizja zarejestrowana w tym miesiącu UTC",
+        "onHold": "Wstrzymane",
+        "unpaidCommissionAvailableForManualPayout": "Niezapłacona prowizja dostępna do ręcznej wypłaty",
+        "available": "Dostępny",
+        "readyForTheNextStatement": "Gotowy na kolejne oświadczenie",
+        "carriedForward": "Przeniesiono dalej",
+        "unpaidBalanceCarriedToTheNextManualPayment": "Niezapłacone saldo przeniesione na następną ręczną płatność",
+        "lifetimePaid": "Opłacone na stałe",
+        "totalOfPaidStatements": "Łączna liczba opłaconych wyciągów",
+        "earningsSummary": "Podsumowanie zarobków"
       },
       "format": {
         "creatorCode": "Kod twórcy",
-        "domainJoin": "Domain join",
-        "renewal": "Renewal",
-        "assignedByStaff": "Assigned by staff",
-        "onHold": "On hold",
-        "available": "Available",
+        "domainJoin": "Dołącz do domeny",
+        "renewal": "Odnowienie",
+        "assignedByStaff": "Przypisane przez personel",
+        "onHold": "Wstrzymane",
+        "available": "Dostępny",
         "paid": "Opłacono",
-        "reversed": "Reversed",
-        "draft": "Draft",
+        "reversed": "Odwrócone",
+        "draft": "Szkic",
         "approved": "Zatwierdzone",
-        "carriedForward": "Carried forward",
-        "void": "Void"
+        "carriedForward": "Przeniesione",
+        "void": "Pustka"
       },
       "page": {
-        "creatorDashboard": "Creator dashboard",
+        "creatorDashboard": "Panel twórcy",
         "value1": "{{value1}} ·",
-        "amountsAreInEurDatesAndMonthlyStatementsUse": "Amounts are in EUR. Dates and monthly statements use UTC.",
-        "activeDomains": "Active domains:",
-        "creatorInformationCouldNotBeLoaded": "Creator information could not be loaded",
-        "reloadThePageOrTryAgainLater": "Reload the page or try again later.",
-        "thisAccountDoesNotHaveACreatorProfile": "This account does not have a creator profile."
+        "amountsAreInEurDatesAndMonthlyStatementsUse": "Kwoty podane są w EUR. Daty i miesięczne zestawienia używają UTC.",
+        "activeDomains": "Aktywne domeny:",
+        "creatorInformationCouldNotBeLoaded": "Informacje o twórcy nie mogły zostać załadowane",
+        "reloadThePageOrTryAgainLater": "Odśwież stronę lub spróbuj ponownie później.",
+        "thisAccountDoesNotHaveACreatorProfile": "To konto nie ma profilu twórcy."
       }
     },
     "app": {
@@ -112,22 +112,22 @@
           "couldNotCompleteTheAssignmentIfItWasReserved": "Nie udało się zakończyć przypisywania. Jeśli miejsce zostało zarezerwowane, spróbuj ponownie z tą samą nazwą użytkownika. Każde miejsce można przypisać tylko raz, każdemu innemu graczowi."
         },
         "creatorAdmin": {
-          "theChangeFailed": "The change failed",
-          "invalidEmailAddress": "Invalid email address"
+          "theChangeFailed": "Zmiana nie powiodła się",
+          "invalidEmailAddress": "Nieprawidłowy adres email"
         },
         "editorialContent": {
-          "ready": "ready",
+          "ready": "gotowe",
           "unavailable": "niedostępne"
         },
         "legalPages": {
-          "ready": "ready",
+          "ready": "gotowe",
           "unavailable": "niedostępne"
         },
         "legendUpgrade": {
           "signInAndSelectALinkedProfileOrChoose": "Zaloguj się i wybierz połączony profil lub odbiorcę prezentu, aby zobaczyć środki na ulepszenie.",
-          "weReAutomaticallySyncingYourPreviousLegendPaymentsYour": "We're automatically syncing your previous Legend payments. Your upgrade will be available once your verified balance is ready.",
-          "yourPaymentHistoryIsTemporarilyUnavailableWeLlRetry": "Your payment history is temporarily unavailable. We'll retry automatically.",
-          "legendUpgradeCreditIsNotAvailableYet": "Legend upgrade credit is not available yet.",
+          "weReAutomaticallySyncingYourPreviousLegendPaymentsYour": "Automatycznie synchronizujemy Twoje poprzednie płatności Legend. Twoja aktualizacja będzie dostępna, gdy zweryfikowane saldo będzie gotowe.",
+          "yourPaymentHistoryIsTemporarilyUnavailableWeLlRetry": "Twoja historia płatności jest tymczasowo niedostępna. Spróbujemy ponownie automatycznie.",
+          "legendUpgradeCreditIsNotAvailableYet": "Kredyt na ulepszenie legendy nie jest jeszcze dostępny.",
           "couldNotCompleteYourLegendUltraClaimRefreshYour": "Nie udało się odebrać Legend Ultra. Odśwież saldo i spróbuj ponownie. Jeśli problem nie ustąpi, skontaktuj się z pomocą."
         },
         "motd": {
@@ -149,11 +149,11 @@
           "unknownError": "Nieznany błąd"
         },
         "siteSearch": {
-          "ready": "ready",
+          "ready": "gotowe",
           "unavailable": "niedostępne"
         },
         "websiteContent": {
-          "ready": "ready",
+          "ready": "gotowe",
           "unavailable": "niedostępne"
         }
       },
@@ -183,25 +183,25 @@
           "antispamMessagesValue1": "antispam_messages:{{value1}}"
         },
         "cms": {
-          "theCmsValue1RequestFailed": "The CMS {{value1}} request failed",
-          "theCmsReturnedAnInvalidValue1Response": "The CMS returned an invalid {{value1}} response",
-          "theCmsServiceBindingIsMissing": "The CMS service binding is missing"
+          "theCmsValue1RequestFailed": "Żądanie CMS {{value1}} nie powiodło się",
+          "theCmsReturnedAnInvalidValue1Response": "CMS zwróciło nieprawidłową odpowiedź {{value1}}",
+          "theCmsServiceBindingIsMissing": "Brak powiązania usługi CMS"
         },
         "editorialContent": {
-          "aReviewImageHasNoUrl": "A review image has no URL",
-          "publishedWebsiteMediaIsIncomplete": "Published website media is incomplete"
+          "aReviewImageHasNoUrl": "Obraz recenzji nie ma adresu URL",
+          "publishedWebsiteMediaIsIncomplete": "Opublikowane media na stronie są niekompletne"
         },
         "legendTheme": {
           "noThemeFound": "Nie znaleziono motywu"
         },
         "mcpData": {
-          "methodNotAllowed": "Method not allowed",
+          "methodNotAllowed": "Metoda niedozwolona",
           "notFound": "Nie znaleziono",
-          "invalidInput": "Invalid input",
-          "statisticsTemporarilyUnavailable": "Statistics temporarily unavailable"
+          "invalidInput": "Nieprawidłowe dane wejściowe",
+          "statisticsTemporarilyUnavailable": "Statystyki tymczasowo niedostępne"
         },
         "newsletterSignup": {
-          "invalidEmailAddress": "Invalid email address",
+          "invalidEmailAddress": "Nieprawidłowy adres email",
           "pendingConfirmation": "pending_confirmation"
         },
         "playerHistory": {
@@ -281,62 +281,62 @@
           }
         },
         "reviewRecoveryTicket": {
-          "recoveryReviewFailed": "Recovery review failed",
-          "ticketNotFound": "Ticket not found",
-          "ticketHasAlreadyBeenReviewed": "Ticket has already been reviewed.",
-          "ticketChangedWhileBeingReviewed": "Ticket changed while being reviewed",
-          "ticketHasAlreadyBeenReviewedAndHasNoPending": "Ticket has already been reviewed and has no pending notification to retry.",
-          "gameServerEmailAvailabilityCheckIsUnavailableTicketWas": "Game-server email availability check is unavailable. Ticket was not approved.",
-          "targetEmailIsAlreadyLinkedToAnotherAccount": "Target email is already linked to another account.",
-          "gameServerRecoverySnapshotIsUnavailableTicketWasNot": "Game-server recovery snapshot is unavailable. Ticket was not approved.",
-          "theAccountIdentityChangedTicketWasNotApproved": "The account identity changed. Ticket was not approved.",
-          "theAccountEmailChangedAfterApprovalANewRecovery": "The account email changed after approval. A new recovery review is required.",
-          "ownerNotificationGracePeriodIsStillActiveWaitFor": "Owner notification grace period is still active. Wait for it to elapse or use the super-admin grace-period override first.",
-          "noAccountOwnerNotificationChallengeExistsForThisVerified": "No account-owner notification challenge exists for this verified email account. Use Notify account owner to start the waiting period on this ticket. Ticket was not approved.",
-          "couldNotConsumeTheAccountOwnerNotificationPassTicket": "Could not consume the account-owner notification pass. Ticket was not approved.",
-          "gameServerEmailUpdateFailedTicketWasNotApproved": "Game-server email update failed. Ticket was not approved.",
-          "accountChangesMayHaveCompletedButTheTicketCould": "Account changes may have completed, but the ticket could not be finalized. Contact an operator before retrying.",
+          "recoveryReviewFailed": "Recenzja odzyskiwania nie powiodła się",
+          "ticketNotFound": "Nie znaleziono biletu",
+          "ticketHasAlreadyBeenReviewed": "Bilet został już sprawdzony.",
+          "ticketChangedWhileBeingReviewed": "Ticket został zmieniony podczas przeglądania",
+          "ticketHasAlreadyBeenReviewedAndHasNoPending": "Zgłoszenie zostało już przejrzane i nie ma oczekujących powiadomień o ponownej próbie.",
+          "gameServerEmailAvailabilityCheckIsUnavailableTicketWas": "Sprawdzenie dostępności emaila serwera gry jest niedostępne. Zgłoszenie nie zostało zatwierdzone.",
+          "targetEmailIsAlreadyLinkedToAnotherAccount": "Adres email jest już powiązany z innym kontem.",
+          "gameServerRecoverySnapshotIsUnavailableTicketWasNot": "Migawka przywracania serwera gry jest niedostępna. Zgłoszenie nie zostało zatwierdzone.",
+          "theAccountIdentityChangedTicketWasNotApproved": "Tożsamość konta została zmieniona. Zgłoszenie nie zostało zatwierdzone.",
+          "theAccountEmailChangedAfterApprovalANewRecovery": "Adres email konta został zmieniony po zatwierdzeniu. Wymagany jest nowy przegląd odzyskiwania.",
+          "ownerNotificationGracePeriodIsStillActiveWaitFor": "Okres łaski powiadomienia właściciela jest nadal aktywny. Poczekaj, aż upłynie, lub najpierw użyj nadpisania okresu łaski przez super-admina.",
+          "noAccountOwnerNotificationChallengeExistsForThisVerified": "Brak wyzwania powiadomienia właściciela konta dla tego zweryfikowanego konta email. Użyj „Powiadom właściciela konta”, aby rozpocząć okres oczekiwania na tym zgłoszeniu. Zgłoszenie nie zostało zatwierdzone.",
+          "couldNotConsumeTheAccountOwnerNotificationPassTicket": "Nie udało się wykorzystać przepustki powiadomienia właściciela konta. Bilet nie został zatwierdzony.",
+          "gameServerEmailUpdateFailedTicketWasNotApproved": "Aktualizacja emaila serwera gry nie powiodła się. Zgłoszenie nie zostało zatwierdzone.",
+          "accountChangesMayHaveCompletedButTheTicketCould": "Zmiany konta mogły zostać zakończone, ale zgłoszenie nie mogło zostać sfinalizowane. Skontaktuj się z operatorem przed ponowną próbą.",
           "emailSendFailed": "email_send_failed",
-          "ticketDecisionWasSavedButTheResultEmailCould": "Ticket decision was saved, but the result email could not be delivered. Retry the same decision to resend it.",
-          "recoveryMayAlreadyBeApprovedButTheOverrideAudit": "Recovery may already be approved, but the override audit could not be finalized. Refresh the ticket before taking another action.",
-          "theOverrideAuditRecordIsMissingRefreshTheTicket": "The override audit record is missing. Refresh the ticket and contact an operator before taking another action.",
-          "thisTicketIsAlreadyBeingReviewed": "This ticket is already being reviewed",
-          "onlyPendingTicketsCanBeApprovedWithAnOverride": "Only pending tickets can be approved with an override.",
-          "couldNotSaveTheOverrideAuditTicketWasNot": "Could not save the override audit. Ticket was not approved.",
-          "onlySuperAdminsCanOverrideRecoverySafeguards": "Only super admins can override recovery safeguards.",
+          "ticketDecisionWasSavedButTheResultEmailCould": "Decyzja zgłoszenia została zapisana, ale nie udało się dostarczyć emaila z wynikiem. Spróbuj ponownie podjąć tę samą decyzję, aby go wysłać ponownie.",
+          "recoveryMayAlreadyBeApprovedButTheOverrideAudit": "Odzyskiwanie może już być zatwierdzone, ale audyt nadpisania nie mógł zostać zakończony. Odśwież ticket przed podjęciem kolejnej akcji.",
+          "theOverrideAuditRecordIsMissingRefreshTheTicket": "Brak rekordu audytu nadpisania. Odśwież bilet i skontaktuj się z operatorem przed podjęciem kolejnej akcji.",
+          "thisTicketIsAlreadyBeingReviewed": "Ten ticket jest już w trakcie przeglądania.",
+          "onlyPendingTicketsCanBeApprovedWithAnOverride": "Tylko oczekujące tickety mogą być zatwierdzone przy użyciu nadpisania.",
+          "couldNotSaveTheOverrideAuditTicketWasNot": "Nie udało się zapisać audytu nadpisania. Ticket nie został zatwierdzony.",
+          "onlySuperAdminsCanOverrideRecoverySafeguards": "Tylko super administratorzy mogą obejść zabezpieczenia odzyskiwania.",
           "approved": "Zatwierdzone"
         },
         "scheduledRetention": {
-          "hytaleRequestCleanupUnavailable": "Hytale request cleanup unavailable",
-          "retentionFailed": "Retention failed"
+          "hytaleRequestCleanupUnavailable": "Czyszczenie żądań Hytale niedostępne",
+          "retentionFailed": "Zachowanie nie powiodło się"
         },
         "serverStatus": {
           "unknown": "Nieznane"
         },
         "shopCheckout": {
-          "signInToUseTheShop": "Sign in to use the shop",
-          "invalidRecipient": "Invalid recipient",
-          "theSelectedGameProfileHasAnInvalidAccountId": "The selected game profile has an invalid account ID. Link it again in your account settings, then try again.",
-          "thisPlayerHasNeverJoined6b6tGiftsCanOnly": "This player has never joined 6b6t. Gifts can only go to players who have joined the server.",
-          "weCouldNotFindThisGameAccountOn6b6t": "We could not find this game account on 6b6t. Join the server once with it, then try again.",
-          "unsupportedCheckoutLanguage": "Unsupported checkout language",
-          "paypalCheckoutIsTemporarilyUnavailable": "PayPal checkout is temporarily unavailable",
-          "unableToDetermineTheWebsiteUrl": "Unable to determine the website URL",
-          "bundleNotFound": "Bundle not found",
-          "paypalIsOnlyAvailableForPermanentRanksPleaseChoose": "PayPal is only available for permanent ranks. Please choose card checkout for subscriptions.",
-          "thisBundleCannotBeGifted": "This bundle cannot be gifted",
-          "targetPlayerIsNotEligibleForThisBundle": "Target player is not eligible for this bundle",
-          "tebexPackageConfigurationUnavailable": "Tebex package configuration unavailable",
-          "tebexPackageMappingIsMissingForValue1": "Tebex package mapping is missing for {{value1}}",
-          "tebexConfigurationUnavailable": "Tebex configuration unavailable",
-          "checkoutProductConfigurationMismatch": "Checkout product configuration mismatch",
-          "checkoutSigningConfigurationUnavailable": "Checkout signing configuration unavailable",
-          "invalidCheckoutIntent": "Invalid checkout intent",
-          "tebexDidNotReturnACheckoutUrl": "Tebex did not return a checkout URL",
-          "tebexBasketTotalDoesNotMatchTheShopCatalog": "Tebex basket total does not match the shop catalog"
+          "signInToUseTheShop": "Zaloguj się, aby używać sklepu",
+          "invalidRecipient": "Nieprawidłowy odbiorca",
+          "theSelectedGameProfileHasAnInvalidAccountId": "Wybrany profil gry ma nieprawidłowy identyfikator konta. Połącz go ponownie w ustawieniach konta, a następnie spróbuj ponownie.",
+          "thisPlayerHasNeverJoined6b6tGiftsCanOnly": "Ten gracz nigdy nie dołączył do 6b6t. Prezenty mogą być wysyłane tylko do graczy, którzy dołączyli na serwer.",
+          "weCouldNotFindThisGameAccountOn6b6t": "Nie udało się znaleźć tego konta gry na 6b6t. Dołącz raz na serwer tym kontem, a potem spróbuj ponownie.",
+          "unsupportedCheckoutLanguage": "Nieobsługiwany język płatności",
+          "paypalCheckoutIsTemporarilyUnavailable": "Płatność przez PayPal jest tymczasowo niedostępna",
+          "unableToDetermineTheWebsiteUrl": "Nie udało się określić adresu URL strony",
+          "bundleNotFound": "Nie znaleziono pakietu",
+          "paypalIsOnlyAvailableForPermanentRanksPleaseChoose": "PayPal jest dostępny tylko dla rang stałych. Proszę wybrać płatność kartą dla subskrypcji.",
+          "thisBundleCannotBeGifted": "Ten pakiet nie może być podarowany",
+          "targetPlayerIsNotEligibleForThisBundle": "Gracz docelowy nie jest uprawniony do tego pakietu",
+          "tebexPackageConfigurationUnavailable": "Konfiguracja pakietu Tebex jest niedostępna",
+          "tebexPackageMappingIsMissingForValue1": "Brak mapowania pakietu Tebex dla {{value1}}",
+          "tebexConfigurationUnavailable": "Konfiguracja Tebex jest niedostępna",
+          "checkoutProductConfigurationMismatch": "Niezgodność konfiguracji produktu przy finalizacji zakupów",
+          "checkoutSigningConfigurationUnavailable": "Konfiguracja podpisywania przy kasie jest niedostępna",
+          "invalidCheckoutIntent": "Nieprawidłowy zamiar finalizacji",
+          "tebexDidNotReturnACheckoutUrl": "Tebex nie zwrócił adresu URL płatności",
+          "tebexBasketTotalDoesNotMatchTheShopCatalog": "Suma w koszyku Tebex nie zgadza się z katalogiem sklepu"
         },
         "websiteContent": {
-          "aPublishedGalleryEntryHasNoImage": "A published gallery entry has no image",
+          "aPublishedGalleryEntryHasNoImage": "Opublikowany wpis w galerii nie ma obrazu",
           "value1Value2": "{{value1}}{{value2}}"
         }
       }
@@ -391,26 +391,26 @@
         }
       },
       "hytaleLinkedPlayers": {
-        "linkedHytalePlayers": "Linked Hytale players",
-        "yourHytaleConnections": "Your Hytale connections",
-        "noHytaleAccountIsLinkedToYourConnectedDiscord": "No Hytale account is linked to your connected Discord accounts.",
-        "linkedTo": "linked to",
-        "disconnect": "Disconnect",
-        "theLinkedRoleRemainsIfYouAlsoHaveA": "? The Linked role remains if you also have a Minecraft link.",
-        "disconnecting": "Disconnecting…",
-        "confirmDisconnect": "Confirm disconnect",
+        "linkedHytalePlayers": "Połączeni gracze Hytale",
+        "yourHytaleConnections": "Twoje połączenia Hytale",
+        "noHytaleAccountIsLinkedToYourConnectedDiscord": "Żadne konto Hytale nie jest połączone z Twoimi połączonymi kontami Discord.",
+        "linkedTo": "połączono z",
+        "disconnect": "Rozłącz",
+        "theLinkedRoleRemainsIfYouAlsoHaveA": "? Rola połączona pozostaje, jeśli masz również połączenie z Minecraftem.",
+        "disconnecting": "Rozłączanie…",
+        "confirmDisconnect": "Potwierdź rozłączenie",
         "cancel": "Anuluj",
-        "disconnectHytale": "Disconnect Hytale"
+        "disconnectHytale": "Odłącz Hytale"
       },
       "hytaleRoleStatus": {
-        "discordConfirmsThatYouHaveTheLinkedRole": "Discord confirms that you have the Linked role.",
-        "thisDiscordAccountIsNotInTheServerUse": "This Discord account is not in the server. Use Join Discord again below; your Hytale connection is preserved.",
-        "yourAccountIsLinkedButWeCouldNotCheck": "Your account is linked, but we could not check Discord access. Try again shortly.",
-        "yourAccountIsLinkedButDiscordAccessIsTaking": "Your account is linked, but Discord access is taking longer than expected. Check again shortly or contact support. You do not need to relink.",
-        "yourAccountIsLinkedWaitingForTheBotTo": "Your account is linked. Waiting for the bot to update Discord access.",
-        "joining": "Joining...",
-        "joinDiscordAgain": "Join Discord again",
-        "checkDiscordAccess": "Check Discord access"
+        "discordConfirmsThatYouHaveTheLinkedRole": "Discord potwierdza, że masz rolę Linked.",
+        "thisDiscordAccountIsNotInTheServerUse": "To konto Discord nie znajduje się na serwerze. Użyj ponownie przycisku „Dołącz do Discorda” poniżej; twoje połączenie z Hytale pozostaje zachowane.",
+        "yourAccountIsLinkedButWeCouldNotCheck": "Twoje konto jest połączone, ale nie mogliśmy sprawdzić dostępu do Discorda. Spróbuj ponownie za chwilę.",
+        "yourAccountIsLinkedButDiscordAccessIsTaking": "Twoje konto jest połączone, ale dostęp do Discorda trwa dłużej niż oczekiwano. Sprawdź ponownie za chwilę lub skontaktuj się z pomocą. Nie musisz ponownie łączyć konta.",
+        "yourAccountIsLinkedWaitingForTheBotTo": "Twoje konto jest połączone. Czekam, aż bot zaktualizuje dostęp do Discorda.",
+        "joining": "Łączenie…",
+        "joinDiscordAgain": "Dołącz ponownie do Discorda",
+        "checkDiscordAccess": "Sprawdź dostęp do Discorda"
       },
       "minecraftAccounts": {
         "gameProfile": "Profil gry",
@@ -443,7 +443,7 @@
         }
       },
       "requiredEmailForm": {
-        "invalidEmailAddress": "Invalid email address",
+        "invalidEmailAddress": "Nieprawidłowy adres email",
         "yourEmailIsNotVerifiedYetOpenTheLink": "Twój adres e-mail nie jest jeszcze zweryfikowany. Otwórz link w skrzynce pocztowej i spróbuj ponownie.",
         "enterAValidEmailAddressYouCanAccess": "Wpisz prawidłowy adres e-mail, do którego masz dostęp.",
         "couldNotCompleteTheRequestPleaseTryAgain": "Nie udało się wykonać żądania. Spróbuj ponownie.",
@@ -535,15 +535,15 @@
     },
     "content": {
       "cmsPreviewBanner": {
-        "cmsPreview": "CMS preview",
-        "draftPreview": "Draft preview",
-        "saveInTheCmsToRefreshThisLinkExpires": "Save in the CMS to refresh. This link expires after 15 minutes.",
-        "exitPreview": "Exit preview"
+        "cmsPreview": "Podgląd CMS",
+        "draftPreview": "Podgląd wersji roboczej",
+        "saveInTheCmsToRefreshThisLinkExpires": "Zapisz w CMS, aby odświeżyć. Ten link wygasa po 15 minutach.",
+        "exitPreview": "Wyjście z podglądu"
       },
       "legalPage": {
-        "thisPageIsTemporarilyUnavailableContact": "This page is temporarily unavailable. Contact",
+        "thisPageIsTemporarilyUnavailableContact": "Ta strona jest tymczasowo niedostępna. Skontaktuj się",
         "contact6b6tOrg": "contact@6b6t.org",
-        "forACopy": "for a copy.",
+        "forACopy": "dla kopii.",
         "loading": "Wczytywanie…",
         "onThisPage": "Na tej stronie",
         "policySections": "Sekcje regulaminu",
@@ -551,22 +551,22 @@
         "lastUpdated": "Ostatnia aktualizacja:"
       },
       "websiteAnnouncements": {
-        "serverAnnouncements": "Server announcements"
+        "serverAnnouncements": "Ogłoszenia serwera"
       },
       "websiteFaqs": {
-        "questionsAreTemporarilyUnavailable": "Questions are temporarily unavailable.",
-        "loadingQuestions": "Loading questions…",
-        "noQuestionsToShow": "No questions to show.",
+        "questionsAreTemporarilyUnavailable": "Pytania są tymczasowo niedostępne.",
+        "loadingQuestions": "Ładowanie pytań…",
+        "noQuestionsToShow": "Brak pytań do wyświetlenia.",
         "frequentlyAskedQuestions": "Najczęściej zadawane pytania"
       },
       "websiteGuide": {
-        "thisGuideIsTemporarilyUnavailable": "This guide is temporarily unavailable.",
-        "loadingGuide": "Loading guide…",
-        "thisGuideIsNotPublished": "This guide is not published."
+        "thisGuideIsTemporarilyUnavailable": "Ten przewodnik jest tymczasowo niedostępny.",
+        "loadingGuide": "Ładowanie przewodnika…",
+        "thisGuideIsNotPublished": "Ten przewodnik nie jest opublikowany."
       },
       "websiteMediaImage": {
-        "imageIsTemporarilyUnavailable": "Image is temporarily unavailable.",
-        "loadingImage": "Loading image…"
+        "imageIsTemporarilyUnavailable": "Obraz jest tymczasowo niedostępny.",
+        "loadingImage": "Ładowanie obrazu…"
       }
     },
     "errorPage": {
@@ -841,9 +841,9 @@
       "prime": "Prime",
       "elite": "Elite",
       "apex": "Apex",
-      "reviewsAreTemporarilyUnavailable": "Reviews are temporarily unavailable.",
-      "loadingReviews": "Loading reviews…",
-      "noReviewsToShow": "No reviews to show.",
+      "reviewsAreTemporarilyUnavailable": "Recenzje są tymczasowo niedostępne.",
+      "loadingReviews": "Ładowanie recenzji…",
+      "noReviewsToShow": "Brak recenzji do wyświetlenia.",
       "reviews": "Recenzje",
       "whatOurCommunitySaysAboutTheirExperience": "Co społeczność mówi o swoich doświadczeniach",
       "averageRating": "Średnia ocena",
@@ -909,7 +909,7 @@
       },
       "featureDefinitions": {
         "prefix": "prefiks",
-        "gifts": "gifts",
+        "gifts": "prezenty",
         "homes": "domy",
         "chatcolors": "kolory czatu",
         "hat": "kapelusz",
@@ -924,8 +924,8 @@
         "vpn": "vpn",
         "builder": "builder",
         "hotspot": "hotspot",
-        "rename": "rename",
-        "seal": "seal",
+        "rename": "zmień nazwę",
+        "seal": "pieczęć",
         "ignore": "ignorowanie",
         "discord": "discord",
         "support": "wsparcie",
@@ -946,7 +946,7 @@
         "chat": "Czat",
         "chat2": "Czat",
         "groupChat": "group_chat",
-        "groupChat2": "Group Chat",
+        "groupChat2": "Czat Grupowy",
         "website": "Strona",
         "website2": "Strona",
         "discord2": "Discord",
@@ -1093,21 +1093,21 @@
         "text5000Players2": "5 000 graczy",
         "chatWithoutItem": "Czat bez przedmiotu",
         "groupChatSize": "Wielkość grupy",
-        "text7Players": "7 Players",
-        "text10Players": "10 Players",
+        "text7Players": "7 Graczy",
+        "text10Players": "10 Graczy",
         "text15Players": "15 graczy",
         "text35Players": "35 graczy",
         "groupChats": "Grupy",
-        "text1Group": "1 Group",
-        "text2Groups": "2 Groups",
+        "text1Group": "1 Grupa",
+        "text2Groups": "2 Grupy",
         "text3Groups": "3 grupy",
         "text4Groups": "4 grupy",
         "missedGroupMessages": "Pominięte wiadomości grupowe",
-        "text25From24Hours": "25 from 24 hours",
+        "text25From24Hours": "25 w ciągu 24 godzin",
         "text100From3Days": "100 z 3 dni",
         "text200From7Days": "200 z 7 dni",
         "groupChatSounds": "Dźwięki czatu grupowego",
-        "text4MoreSounds": "4 More Sounds",
+        "text4MoreSounds": "4 Dodatkowe Dźwięki",
         "text12Sounds": "12 dźwięków",
         "text28Sounds": "28 dźwięków",
         "groupOfficers": "Oficerowie grupy",
@@ -1117,7 +1117,7 @@
         "groupDescriptionPin": "Opis i przypięta wiadomość grupy",
         "renameYourGroup": "Zmień nazwę grupy",
         "groupNameLength": "Długość nazwy grupy",
-        "text16Characters": "16 Characters",
+        "text16Characters": "16 Znaków",
         "text24Characters": "24 znaki",
         "text32Characters": "32 znaki",
         "hostedByALegend": "Prowadzona przez Legend",
@@ -1237,7 +1237,7 @@
         "howLongYouWaitBetweenChatMessagesPrivateMessages": "Ile czasu musisz odczekać między wiadomościami na czacie / prywatnymi wiadomościami (/msg).",
         "theMaximumAmountOfPlayersThatYouCanIgnore": "Maksymalna liczba graczy, których możesz zignorować za pomocą /ignore",
         "talkInChatWithoutNeedingToHaveAnItem": "Pisz na czacie bez konieczności posiadania przedmiotu w ekwipunku",
-        "howManyPlayersCanBeInAGroupYou": "How many players can be in a group you lead. Without a rank: 5.",
+        "howManyPlayersCanBeInAGroupYou": "Ile graczy może znajdować się w grupie, którą prowadzisz. Bez rangi: 5.",
         "howManyGroupsYouCanBeInAtThe": "Do ilu grup możesz należeć jednocześnie. Bez rangi: 1.",
         "whenYouLogInYouSeeTheGroupMessages": "Po zalogowaniu zobaczysz pominięte wiadomości grupowe.",
         "pickYourOwnSoundsForInvitesYourNameMessages": "Wybierz dźwięki zaproszeń, swojej nazwy, wiadomości i wejścia członków. Słyszysz je tylko Ty. Inni słyszą standardowe dźwięki.",
@@ -1395,8 +1395,8 @@
         "snowy": "Śnieżny"
       },
       "likelyBotMarker": {
-        "likelyABot": "Likely a bot",
-        "markedAsAPlayerMadeBotBy6b6t": "Marked as a player-made bot by 6b6t"
+        "likelyABot": "Prawdopodobnie bot",
+        "markedAsAPlayerMadeBotBy6b6t": "Oznaczony przez 6b6t jako bot stworzony przez gracza"
       },
       "playerProfileContent": {
         "designPreviewSamplePlayerStatistics": "Podgląd projektu: przykładowe statystyki gracza.",
@@ -1419,25 +1419,25 @@
         "thisPlayerDoesNotHaveAnyStatisticsAvailableYet": "Ten gracz nie ma jeszcze dostępnych statystyk.",
         "aboutRecordedTotals": "Informacje o zapisanych sumach",
         "theStatsResetOnMay222026WasDeliberate": "Reset statystyk z 22 maja 2026 roku był celowy. Rankingi wszech czasów pokazują graczy aktywnych od tego dnia.",
-        "playerSkin": "Player skin"
+        "playerSkin": "Skórka gracza"
       },
       "playerProfile": {
-        "playerStatisticsAreTemporarilyUnavailable": "Player statistics are temporarily unavailable",
-        "pleaseTryAgainInAMinute": "Please try again in a minute.",
-        "checkingStatisticsAgain": "Checking statistics again.",
-        "statisticsAreStillUnavailable": "Statistics are still unavailable.",
-        "trying": "Trying…",
+        "playerStatisticsAreTemporarilyUnavailable": "Statystyki gracza są tymczasowo niedostępne",
+        "pleaseTryAgainInAMinute": "Proszę spróbuj ponownie za minutę.",
+        "checkingStatisticsAgain": "Sprawdzanie statystyk ponownie.",
+        "statisticsAreStillUnavailable": "Statystyki są nadal niedostępne.",
+        "trying": "Próbowanie…",
         "tryAgain": "Spróbuj ponownie"
       },
       "playerSkinView": {
-        "ready": "ready",
+        "ready": "gotowe",
         "error": "błąd",
-        "playerSMinecraftSkin": "Player's Minecraft skin",
-        "patPlayerSHead": "Pat player's head",
-        "steveSDefaultMinecraftSkin": "Steve's default Minecraft skin",
-        "text3dSkinLoaded": "3D skin loaded",
-        "text3dViewUnavailable": "3D view unavailable",
-        "loading3dSkin": "Loading 3D skin…"
+        "playerSMinecraftSkin": "Skórka gracza w Minecraft",
+        "patPlayerSHead": "Pogłaszcz głowę gracza",
+        "steveSDefaultMinecraftSkin": "Domyślna skórka Steve'a w Minecraft",
+        "text3dSkinLoaded": "Skórka 3D załadowana",
+        "text3dViewUnavailable": "Widok 3D niedostępny",
+        "loading3dSkin": "Ładowanie skórki 3D…"
       },
       "playerBadgeDisplay": {
         "text2025HalloweenChallengeIcon": "Ikona wyzwania halloweenowego 2025",
@@ -1479,7 +1479,7 @@
         "legend": "legend",
         "champion": "champion",
         "hero": "hero",
-        "playerSkin": "Player skin",
+        "playerSkin": "Skórka gracza",
         "playerStats": "Statystyki gracza",
         "memberSince": "🗓️ Członek od",
         "returnToLeaderboards": "Wróć do rankingów",
@@ -1509,11 +1509,11 @@
         "nextSlide": "Następny slajd"
       },
       "cookieBanner": {
-        "cookieSettings": "Cookie settings",
-        "cookiePreferences": "Cookie preferences",
+        "cookieSettings": "Ustawienia plików cookie",
+        "cookiePreferences": "Preferencje plików cookie",
         "cookieConsent": "Zgoda na pliki cookie",
         "gdpr": "RODO",
-        "acceptCookiesForAnalyticsAndSessionRecordingsOrDecline": "Accept cookies for analytics and session recordings, or decline to use cookieless analytics. You can change your choice in Cookie settings.",
+        "acceptCookiesForAnalyticsAndSessionRecordingsOrDecline": "Akceptuj pliki cookie do analiz i nagrań sesji, lub odrzuć, aby korzystać z analityki bez plików cookie. Możesz zmienić swój wybór w ustawieniach plików cookie.",
         "privacyPolicy": "Polityka prywatności",
         "decline": "Odrzuć",
         "acceptAll": "Akceptuj wszystkie"

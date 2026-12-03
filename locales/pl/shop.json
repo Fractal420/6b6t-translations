@@ -42,7 +42,7 @@
       "theUltimateSubscriptionForApexRankHolders500Homes": "Najwyższa subskrypcja dla posiadaczy Apex. 500 domów, 80 balonów, /cigar, własny efekt świecenia i wiele więcej.",
       "text500Homes": "500 domów",
       "text80Balloons": "80 balonów",
-      "text35PlayerGroupChats": "35-Player Group Chats",
+      "text35PlayerGroupChats": "Czaty Grupowe 35 graczy",
       "customGlow": "Własny glow",
       "legendUltraPayOnceKeepItForever": "Legend Ultra · Zapłać raz i zachowaj na zawsze",
       "from99999": "Od 999,99 €",
@@ -140,9 +140,9 @@
       "previousReview": "Poprzednia recenzja",
       "nextReview": "Następna recenzja",
       "goToReviewByValue1": "Przejdź do recenzji użytkownika {{value1}}",
-      "reviewsAreTemporarilyUnavailable": "Reviews are temporarily unavailable.",
-      "loadingReviews": "Loading reviews…",
-      "noReviewsToShow": "No reviews to show.",
+      "reviewsAreTemporarilyUnavailable": "Recenzje są tymczasowo niedostępne.",
+      "loadingReviews": "Ładowanie recenzji…",
+      "noReviewsToShow": "Brak recenzji do wyświetlenia.",
       "playerReviews": "Recenzje graczy",
       "whatOurPlayersAreSaying": "Co mówią nasi gracze",
       "prime": "Prime",
@@ -187,9 +187,9 @@
       "giftRecipientValue1ChooseARankBelowToContinue": "Odbiorca prezentu: {{value1}}. Wybierz poniżej rangę, aby kontynuować."
     },
     "shopSchema": {
-      "text6b6tPermanentRanks": "6b6t permanent ranks",
-      "text6b6tValue1Rank": "6b6t {{value1}} rank",
-      "value1LifetimeRankOnThe6b6tMinecraftServer": "{{value1}} lifetime rank on the 6b6t Minecraft server.",
+      "text6b6tPermanentRanks": "6b6t stałe rangi",
+      "text6b6tValue1Rank": "6b6t {{value1}} ranga",
+      "value1LifetimeRankOnThe6b6tMinecraftServer": "Ranga {{value1}} na stałe na serwerze 6b6t Minecraft.",
       "text6b6t": "6b6t"
     },
     "subscriptionComparisonGrid": {

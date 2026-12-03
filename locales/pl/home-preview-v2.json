@@ -73,32 +73,32 @@
       "closeImage": "Zamknij obraz",
       "previousImage": "Poprzedni obraz",
       "nextImage": "Następny obraz",
-      "credit": "Credit:",
+      "credit": "Autor:",
       "value1Value2": "{{value1}}{{value2}}"
     },
     "homeV2Media": {
       "text6b6tShorts": "Shortsy 6b6t",
       "text6b6tOnYoutube": "6b6t na YouTube.",
       "youtubeChannel": "Kanał YouTube",
-      "videosAreTemporarilyUnavailable": "Videos are temporarily unavailable.",
-      "loadingVideos": "Loading videos…",
-      "noVideosToShow": "No videos to show.",
-      "selectAShortToWatch": "Select a Short to watch.",
+      "videosAreTemporarilyUnavailable": "Filmy są tymczasowo niedostępne.",
+      "loadingVideos": "Ładowanie filmów…",
+      "noVideosToShow": "Brak filmów do wyświetlenia.",
+      "selectAShortToWatch": "Wybierz krótki film do obejrzenia.",
       "madeByThePlayers": "Stworzone przez graczy",
       "text6b6tGallery": "Galeria 6b6t.",
       "galleryCategory": "Kategoria galerii",
       "all": "wszystkie",
       "latest": "Najnowsze",
-      "featured": "featured",
+      "featured": "polecane",
       "featured2": "Wyróżnione",
       "galleryIsTemporarilyUnavailable": "Galeria jest tymczasowo niedostępna.",
       "loadingCommunityScreenshots": "Wczytywanie zrzutów ekranu społeczności…",
       "noScreenshotsInThisCategory": "Brak zrzutów ekranu w tej kategorii.",
       "openValue1Fullscreen": "Otwórz {{value1}} na pełnym ekranie",
-      "load": "Load",
-      "more": "more",
-      "photo": "photo",
-      "photos": "photos"
+      "load": "Załaduj",
+      "more": "więcej",
+      "photo": "zdjęcie",
+      "photos": "zdjęcia"
     },
     "homeV2MobileAccount": {
       "profile": "Profil",
@@ -139,8 +139,8 @@
       "openNavigationMenu": "Otwórz menu nawigacji"
     },
     "homeV2ShortCard": {
-      "playValue1": "Play {{value1}}",
-      "watchThis6b6tShortCloseThePlayerToStop": "Watch this 6b6t Short. Close the player to stop playback.",
+      "playValue1": "Graj {{value1}}",
+      "watchThis6b6tShortCloseThePlayerToStop": "Obejrzyj ten krótki filmik 6b6t. Zamknij odtwarzacz, aby zatrzymać odtwarzanie.",
       "watchOnYoutube": "Obejrzyj na YouTube"
     },
     "homeV2": {

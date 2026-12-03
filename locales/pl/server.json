@@ -11,7 +11,7 @@
         "completed": "zakończone",
         "opened": "otwarte",
         "webhookServiceIsNotConfigured": "Usługa webhooków nie jest skonfigurowana",
-        "nonProductionPaymentEvent": "Non-production payment event",
+        "nonProductionPaymentEvent": "Zdarzenie płatności nieprodukcyjne",
         "invalidWebhookSignature": "Nieprawidłowy podpis webhooka",
         "webhookProcessingFailed": "Przetwarzanie webhooka nie powiodło się"
       },
@@ -33,7 +33,7 @@
           }
         },
         "newsletter": {
-          "unauthorized": "unauthorized",
+          "unauthorized": "nieautoryzowany",
           "invalidEmail": "invalid_email",
           "rateLimited": "rate_limited",
           "unavailable": "niedostępne"
@@ -53,7 +53,7 @@
           "noFilePathProvided": "Nie podano ścieżki pliku",
           "invalidFilePath": "Nieprawidłowa ścieżka pliku",
           "fileNotFound": "Nie znaleziono pliku",
-          "mediaIsTemporarilyUnavailable": "Media is temporarily unavailable"
+          "mediaIsTemporarilyUnavailable": "Media są tymczasowo niedostępne"
         }
       },
       "monitoring": {
@@ -77,7 +77,7 @@
         }
       },
       "stripe": {
-        "nonProductionPaymentEvent": "Non-production payment event",
+        "nonProductionPaymentEvent": "Zdarzenie płatności nieprodukcyjne",
         "unknownError": "Nieznany błąd",
         "webhookErrorValue1": "Błąd webhooka: {{value1}}",
         "received": "Odebrano",
@@ -95,7 +95,7 @@
         "missingSignature": "Brak podpisu",
         "invalidSignature": "Nieprawidłowy podpis",
         "webhookServiceIsNotConfigured": "Usługa webhooków nie jest skonfigurowana",
-        "nonProductionPaymentEvent": "Non-production payment event",
+        "nonProductionPaymentEvent": "Zdarzenie płatności nieprodukcyjnej",
         "webhookProcessingFailed": "Przetwarzanie webhooka nie powiodło się"
       },
       "telegram": {
@@ -125,11 +125,11 @@
       "admin": {
         "cloudflareAccess": {
           "localDevelopment": "Lokalne środowisko programistyczne",
-          "invalidEmailAddress": "Invalid email address"
+          "invalidEmailAddress": "Nieprawidłowy adres email"
         }
       },
       "adminTableSearch": {
-        "invalidNumber": "Invalid number"
+        "invalidNumber": "Nieprawidłowa liczba"
       },
       "auth": {
         "accountLinkHistory": {
@@ -181,23 +181,23 @@
       },
       "commandService": {
         "outbox": {
-          "unsupportedCommandRecipient": "Unsupported command recipient",
-          "invalidCommand": "Invalid command",
+          "unsupportedCommandRecipient": "Nieobsługiwany odbiorca polecenia",
+          "invalidCommand": "Nieprawidłowa komenda",
           "delivered": "dostarczone",
           "completed": "zakończone",
-          "deliveryFailed": "Delivery failed",
-          "rankGrantReadBackDidNotConfirmValue1": "Rank grant read-back did not confirm {{value1}}",
-          "rankLookupFailed": "Rank lookup failed"
+          "deliveryFailed": "Dostawa nie powiodła się",
+          "rankGrantReadBackDidNotConfirmValue1": "Przyznanie rangi nie potwierdziło {{value1}}",
+          "rankLookupFailed": "Nie udało się odnaleźć rangi"
         },
         "reversals": {
-          "skipped": "skipped"
+          "skipped": "pominięto"
         },
         "transport": {
           "unknownCommandServiceError": "Nieznany błąd usługi komend"
         }
       },
       "communityEventAdminSchema": {
-        "anExtensionReasonIsRequired": "An extension reason is required"
+        "anExtensionReasonIsRequired": "Wymagany jest powód przedłużenia"
       },
       "communityEventRateLimit": {
         "tooManyRequests": "Zbyt wiele żądań",
@@ -219,57 +219,57 @@
         "reachTheGoalByAugust14ToUnlockA": "Osiągnij cel do 14 sierpnia, aby odblokować potężny dupe na całym 6b6t na 72 godziny. Jeśli cel zostanie osiągnięty później, wydarzenie zostanie przeniesione na najbliższy kolejny weekend."
       },
       "communityHistory": {
-        "useASiteRelativePathOrPublicHttpsImage": "Use a site-relative path or public HTTPS image URL",
-        "useAUniqueLowercaseIdWithHyphens": "Use a unique lowercase ID with hyphens"
+        "useASiteRelativePathOrPublicHttpsImage": "Użyj ścieżki względnej do witryny lub publicznego adresu URL obrazu HTTPS",
+        "useAUniqueLowercaseIdWithHyphens": "Użyj unikalnego identyfikatora w małych literach z myślnikami"
       },
       "creator": {
         "creemRenewal": {
           "unknownError": "Nieznany błąd"
         },
         "dailyReport": {
-          "discordReturnedHttpValue1": "Discord returned HTTP {{value1}}",
+          "discordReturnedHttpValue1": "Discord zwrócił kod HTTP {{value1}}",
           "unknown": "nieznane",
           "failed": "nieudane",
-          "webhookDeliveryOutcomeIsUnknownVerifyDiscordBeforeRetrying": "Webhook delivery outcome is unknown; verify Discord before retrying",
-          "webhookCouldNotBePreparedForDelivery": "Webhook could not be prepared for delivery"
+          "webhookDeliveryOutcomeIsUnknownVerifyDiscordBeforeRetrying": "Wynik dostarczenia webhooka jest nieznany; sprawdź Discord przed ponowną próbą",
+          "webhookCouldNotBePreparedForDelivery": "Webhook nie mógł zostać przygotowany do dostarczenia"
         },
         "job": {
-          "jointrackerLookupFailed": "JoinTracker lookup failed",
+          "jointrackerLookupFailed": "Nie udało się odnaleźć JoinTracker",
           "unknownError": "Nieznany błąd"
         },
         "store": {
-          "learnedFromAnExcludedSelfPurchase": "Learned from an excluded self-purchase",
-          "creatorAttributionWasNotStored": "Creator attribution was not stored",
-          "creatorRenewalAttributionWasNotStored": "Creator renewal attribution was not stored",
-          "theWebsiteD1BindingDbIsNotConfigured": "The website D1 binding DB is not configured",
-          "attributionNotFound": "Attribution not found",
-          "onlyAttributionsInReviewOrPendingCanBeResolved": "Only attributions in review or pending can be resolved",
-          "resolveTheGiftRecipientBeforeAssigningAttribution": "Resolve the gift recipient before assigning attribution",
-          "enterTheVerifiedEurGrossBeforeAssigning": "Enter the verified EUR gross before assigning",
-          "grossIsProviderVerifiedForThisPayment": "Gross is provider-verified for this payment",
-          "aRenewalCanOnlyBeAssignedToItsInherited": "A renewal can only be assigned to its inherited creator",
-          "chooseAnExistingCreator": "Choose an existing creator",
-          "verifiedEurGrossExceedsTheAllowedRange": "Verified EUR gross exceeds the allowed range",
-          "anAdminCannotAssignTheirOwnCreatorAccount": "An admin cannot assign their own creator account",
-          "creatorIsInactive": "Creator is inactive",
-          "selfPurchaseCannotBeAssigned": "Self-purchase cannot be assigned",
-          "thisAttributionChangedRefreshAndTryAgain": "This attribution changed. Refresh and try again.",
-          "onlyInitialPaymentsInReviewWithAVerifiedAmount": "Only initial payments in review with a verified amount can be retried"
+          "learnedFromAnExcludedSelfPurchase": "Nauczono się z wykluczonego własnego zakupu",
+          "creatorAttributionWasNotStored": "Atrybucja twórcy nie została zapisana",
+          "creatorRenewalAttributionWasNotStored": "Atrybucja odnowienia twórcy nie została zapisana",
+          "theWebsiteD1BindingDbIsNotConfigured": "Baza danych powiązań D1 witryny nie jest skonfigurowana",
+          "attributionNotFound": "Nie znaleziono atrybucji",
+          "onlyAttributionsInReviewOrPendingCanBeResolved": "Tylko przypisania w trakcie przeglądu lub oczekujące mogą zostać rozwiązane",
+          "resolveTheGiftRecipientBeforeAssigningAttribution": "Rozwiąż odbiorcę prezentu przed przypisaniem atrybucji",
+          "enterTheVerifiedEurGrossBeforeAssigning": "Wprowadź zweryfikowaną kwotę brutto w EUR przed przydzieleniem",
+          "grossIsProviderVerifiedForThisPayment": "Kwota brutto jest zweryfikowana przez dostawcę dla tej płatności",
+          "aRenewalCanOnlyBeAssignedToItsInherited": "Odnowienie może być przypisane wyłącznie do dziedziczonego twórcy",
+          "chooseAnExistingCreator": "Wybierz istniejącego twórcę",
+          "verifiedEurGrossExceedsTheAllowedRange": "Zweryfikowana wartość brutto EUR przekracza dozwolony zakres",
+          "anAdminCannotAssignTheirOwnCreatorAccount": "Administrator nie może przypisać własnego konta twórcy",
+          "creatorIsInactive": "Twórca jest nieaktywny",
+          "selfPurchaseCannotBeAssigned": "Zakup własny nie może być przypisany",
+          "thisAttributionChangedRefreshAndTryAgain": "Ten atrybut został zmieniony. Odśwież i spróbuj ponownie.",
+          "onlyInitialPaymentsInReviewWithAVerifiedAmount": "Tylko początkowe płatności w trakcie przeglądu, które mają zweryfikowaną kwotę, mogą być ponownie przetworzone."
         }
       },
       "creem": {
         "checkout": {
-          "checkoutOperationFailed": "Checkout operation failed",
+          "checkoutOperationFailed": "Operacja płatności nie powiodła się",
           "creemApiKeyIsNotConfigured": "CREEM_API_KEY nie jest skonfigurowany",
-          "originHeaderNotFound": "Origin header not found",
-          "bundleNotFound": "Bundle not found",
-          "thisBundleIsNotAvailableForCreemCheckout": "This bundle is not available for Creem checkout",
-          "thisBundleCannotBeGiftedAtCheckout": "This bundle cannot be gifted at checkout",
-          "recipientMustHaveAVerifiedGameProfileBeforeCheckout": "Recipient must have a verified game profile before checkout",
-          "targetPlayerIsNotEligibleForThisBundle": "Target player is not eligible for this bundle",
-          "trialOfferHasExpiredThisOfferIsNoLonger": "Trial offer has expired. This offer is no longer available.",
-          "checkoutProductConfigurationMismatch": "Checkout product configuration mismatch",
-          "failedToCreateCreemCheckoutSession": "Failed to create Creem checkout session"
+          "originHeaderNotFound": "Nagłówek origin nie został znaleziony",
+          "bundleNotFound": "Pakiet nie został znaleziony",
+          "thisBundleIsNotAvailableForCreemCheckout": "Ten pakiet nie jest dostępny w kasie Creem.",
+          "thisBundleCannotBeGiftedAtCheckout": "Ten pakiet nie może być podarowany przy finalizacji zakupu",
+          "recipientMustHaveAVerifiedGameProfileBeforeCheckout": "Odbiorca musi mieć zweryfikowany profil gry przed finalizacją",
+          "targetPlayerIsNotEligibleForThisBundle": "Docelowy gracz nie kwalifikuje się do tego pakietu",
+          "trialOfferHasExpiredThisOfferIsNoLonger": "Oferta próbna wygasła. Ta oferta nie jest już dostępna.",
+          "checkoutProductConfigurationMismatch": "Niezgodność konfiguracji produktu przy finalizacji",
+          "failedToCreateCreemCheckoutSession": "Nie udało się utworzyć sesji płatności Creem"
         }
       },
       "db": {
@@ -289,15 +289,15 @@
         "unknownDiscordError": "Nieznany błąd Discord"
       },
       "discordEmbed": {
-        "viewPage": "View page"
+        "viewPage": "Zobacz stronę"
       },
       "effectRuntime": {
-        "tebexReturnedAnInvalidCheckoutResponse": "Tebex returned an invalid checkout response",
-        "paymentProviderRequestFailed": "Payment provider request failed",
-        "tebexRejectedTheCheckoutRequest": "Tebex rejected the checkout request",
-        "paymentProviderResponseFailed": "Payment provider response failed",
-        "paymentProviderResponseExceedsTheSizeLimit": "Payment provider response exceeds the size limit",
-        "paymentProviderRequestTimedOut": "Payment provider request timed out"
+        "tebexReturnedAnInvalidCheckoutResponse": "Tebex zwrócił nieprawidłową odpowiedź przy finalizacji zakupu",
+        "paymentProviderRequestFailed": "Żądanie do dostawcy płatności nie powiodło się",
+        "tebexRejectedTheCheckoutRequest": "Tebex odrzucił żądanie płatności",
+        "paymentProviderResponseFailed": "Odpowiedź dostawcy płatności nie powiodła się",
+        "paymentProviderResponseExceedsTheSizeLimit": "Odpowiedź dostawcy płatności przekracza limit rozmiaru",
+        "paymentProviderRequestTimedOut": "Żądanie dostawcy płatności przekroczyło limit czasu"
       },
       "email": {
         "text6b6tAccounts": "Konta 6b6t",
@@ -308,11 +308,11 @@
       },
       "link": {
         "discord": {
-          "missingRequiredDiscordOauthEnvironmentVariables": "Missing required Discord OAuth environment variables",
-          "missingRequiredDiscordClientIdEnvironmentVariable": "Missing required Discord CLIENT_ID environment variable",
-          "noPlayerInfoFoundForUser": "No player info found for user.",
-          "noDiscordIdFoundForUser": "No Discord ID found for user.",
-          "noTokensFoundForUser": "No tokens found for user."
+          "missingRequiredDiscordOauthEnvironmentVariables": "Brak wymaganych zmiennych środowiskowych Discord OAuth",
+          "missingRequiredDiscordClientIdEnvironmentVariable": "Brak wymaganej zmiennej środowiskowej CLIENT_ID dla Discorda",
+          "noPlayerInfoFoundForUser": "Nie znaleziono informacji o graczu dla tego użytkownika.",
+          "noDiscordIdFoundForUser": "Nie znaleziono ID Discorda dla użytkownika.",
+          "noTokensFoundForUser": "Nie znaleziono tokenów dla użytkownika."
         },
         "telegramMembership": {
           "unknownError": "Nieznany błąd"
@@ -384,18 +384,18 @@
           "creemRefundRequestFailedWithStatusValue1": "Żądanie zwrotu Creem nie powiodło się ze statusem {{value1}}"
         },
         "validation": {
-          "motdMustBeAtLeast3CharactersLong": "MOTD must be at least 3 characters long",
-          "motdMustBeAtMost120CharactersLong": "MOTD must be at most 120 characters long",
-          "invalidEmailAddress": "Invalid email address"
+          "motdMustBeAtLeast3CharactersLong": "MOTD musi mieć co najmniej 3 znaki",
+          "motdMustBeAtMost120CharactersLong": "MOTD musi mieć maksymalnie 120 znaków",
+          "invalidEmailAddress": "Nieprawidłowy adres email"
         }
       },
       "printify": {
         "claimValidation": {
-          "invalidEmailAddress": "Invalid email address",
-          "useATwoLetterCountryCode": "Use a two-letter country code",
-          "invalidDate": "Invalid date",
-          "purchaseInformationBrieflyDescribeWhatYouBoughtAndWhen": "Purchase information: briefly describe what you bought and when (at least 10 characters).",
-          "purchaseInformationMustBe2000CharactersOrFewer": "Purchase information must be 2,000 characters or fewer."
+          "invalidEmailAddress": "Nieprawidłowy adres email",
+          "useATwoLetterCountryCode": "Użyj dwuliterowego kodu kraju",
+          "invalidDate": "Nieprawidłowa data",
+          "purchaseInformationBrieflyDescribeWhatYouBoughtAndWhen": "Informacje o zakupie: krótko opisz, co kupiłeś i kiedy (minimum 10 znaków).",
+          "purchaseInformationMustBe2000CharactersOrFewer": "Informacje o zakupie muszą mieć 2000 znaków lub mniej."
         },
         "claims": {
           "physicalProductFulfillmentIsNotOpenYet": "Realizacja produktów fizycznych nie jest jeszcze dostępna.",
@@ -403,25 +403,25 @@
           "unknownError": "Nieznany błąd",
           "physicalProductFulfillmentIsTemporarilyUnavailable": "Realizacja produktów fizycznych jest tymczasowo niedostępna.",
           "submitting": "wysyłanie",
-          "physicalProductClaimsAreNotAvailableYet": "Physical product claims are not available yet.",
-          "thisPhysicalProductWasAlreadyFulfilled": "This physical product was already fulfilled.",
-          "noUnclaimedPhysicalProductIsLinkedToThisAccount": "No unclaimed physical product is linked to this account.",
+          "physicalProductClaimsAreNotAvailableYet": "Reklamacje produktów fizycznych nie są jeszcze dostępne.",
+          "thisPhysicalProductWasAlreadyFulfilled": "Ten fizyczny produkt został już zrealizowany.",
+          "noUnclaimedPhysicalProductIsLinkedToThisAccount": "Nie ma nieodebranego fizycznego produktu powiązanego z tym kontem.",
           "reserved": "zarezerwowane",
-          "thisPhysicalProductAlreadyHasAClaim": "This physical product already has a claim",
-          "physicalProductRequestsAreNotAvailableYet": "Physical product requests are not available yet.",
-          "chooseAQualifyingPurchaseType": "Choose a qualifying purchase type.",
-          "aRequestForThisProductAlreadyExists": "A request for this product already exists.",
-          "thisPhysicalProductAlreadyHasAnOrderOrClaim": "This physical product already has an order or claim.",
-          "thisRequestChangedRefreshAndTryAgain": "This request changed. Refresh and try again.",
-          "requestNotFound": "Request not found.",
-          "thisRequestHasNoFinalEmailToResend": "This request has no final email to resend.",
-          "thisRequestHasAlreadyBeenReviewedOrIsProcessing": "This request has already been reviewed or is processing.",
-          "addACustomerFacingExplanationForThisDecision": "Add a customer-facing explanation for this decision.",
-          "theEncryptedShippingAddressIsMissing": "The encrypted shipping address is missing.",
-          "physicalProductFulfillmentIsDisabled": "Physical product fulfillment is disabled.",
+          "thisPhysicalProductAlreadyHasAClaim": "Ten fizyczny produkt już ma roszczenie",
+          "physicalProductRequestsAreNotAvailableYet": "Żądania produktów fizycznych nie są jeszcze dostępne.",
+          "chooseAQualifyingPurchaseType": "Wybierz kwalifikujący się typ zakupu.",
+          "aRequestForThisProductAlreadyExists": "Żądanie tego produktu już istnieje.",
+          "thisPhysicalProductAlreadyHasAnOrderOrClaim": "Ten produkt fizyczny już posiada zamówienie lub roszczenie.",
+          "thisRequestChangedRefreshAndTryAgain": "To żądanie uległo zmianie. Odśwież i spróbuj ponownie.",
+          "requestNotFound": "Nie znaleziono żądania.",
+          "thisRequestHasNoFinalEmailToResend": "To żądanie nie ma ostatecznego emaila do ponownego wysłania.",
+          "thisRequestHasAlreadyBeenReviewedOrIsProcessing": "Ten wniosek został już rozpatrzony lub jest przetwarzany.",
+          "addACustomerFacingExplanationForThisDecision": "Dodaj wyjaśnienie skierowane do klienta dla tej decyzji.",
+          "theEncryptedShippingAddressIsMissing": "Zaszyfrowany adres wysyłki jest nieobecny.",
+          "physicalProductFulfillmentIsDisabled": "Realizacja produktów fizycznych jest wyłączona.",
           "processing": "przetwarzanie",
-          "anotherAdminAlreadyStartedReviewingThisRequest": "Another admin already started reviewing this request.",
-          "historicalRequestChangedDuringReview": "Historical request changed during review"
+          "anotherAdminAlreadyStartedReviewingThisRequest": "Inny administrator już rozpoczął przeglądanie tego żądania.",
+          "historicalRequestChangedDuringReview": "Żądanie historyczne zmienione podczas przeglądu"
         },
         "email": {
           "emailDeliveryFailed": "Dostarczenie e-maila nie powiodło się"
@@ -468,9 +468,9 @@
           "failedToCreateChallenge": "Nie udało się utworzyć wyzwania",
           "theAccountOwnerChangedRestartRecoveryToNotifyThe": "Właściciel konta się zmienił. Rozpocznij odzyskiwanie od nowa, aby powiadomić obecnego właściciela.",
           "emailSendFailed": "email_send_failed",
-          "dailyEmailLimitReachedTheTicketIsStillPending": "Daily email limit reached. The ticket is still pending and no waiting period was started. Retry owner notification when email delivery is available.",
-          "ownerNotificationCouldNotBeDeliveredTheTicketIs": "Owner notification could not be delivered. The ticket is still pending and no waiting period was started. Retry owner notification when email delivery is available.",
-          "theOwnerNotificationChangedWhileItWasBeingDelivered": "The owner notification changed while it was being delivered. Refresh before continuing.",
+          "dailyEmailLimitReachedTheTicketIsStillPending": "Osiągnięto dzienny limit wiadomości email. Zgłoszenie nadal czeka i nie rozpoczęto okresu oczekiwania. Spróbuj ponownie powiadomić właściciela, gdy dostawa email będzie dostępna.",
+          "ownerNotificationCouldNotBeDeliveredTheTicketIs": "Powiadomienie właściciela nie mogło zostać dostarczone. Zgłoszenie nadal oczekuje i nie rozpoczęto okresu oczekiwania. Spróbuj ponownie wysłać powiadomienie właściciela, gdy dostawa email będzie dostępna.",
+          "theOwnerNotificationChangedWhileItWasBeingDelivered": "Powiadomienie właściciela zmieniło się w trakcie dostarczania. Odśwież przed kontynuowaniem.",
           "created": "utworzone",
           "invalidOrExpiredBlockToken": "Nieprawidłowy lub wygasły token blokady.",
           "thisRecoveryAttemptWasAlreadyBlocked": "Ta próba odzyskiwania została już zablokowana.",
@@ -500,10 +500,10 @@
           "verificationFailed": "verification_failed"
         },
         "provider": {
-          "storedOwnerEmailNeedsReviewVerifyAccountOwnershipBefore": "Stored owner email needs review. Verify account ownership before correcting the game-server email. Recovery was not approved.",
+          "storedOwnerEmailNeedsReviewVerifyAccountOwnershipBefore": "Przechowywany adres email właściciela wymaga weryfikacji. Zweryfikuj własność konta przed poprawieniem emaila serwera gry. Odzyskiwanie nie zostało zatwierdzone.",
           "unavailable": "niedostępne",
           "found": "znaleziono",
-          "invalidEmailAddress": "Invalid email address",
+          "invalidEmailAddress": "Nieprawidłowy adres email",
           "notFound": "not_found",
           "base": "baza",
           "stash": "skrytka",
@@ -525,11 +525,11 @@
           "invalid": "nieprawidłowe"
         },
         "validation": {
-          "invalidRecoverySessionToken": "Invalid recovery session token",
-          "enterAValidEmailAddress": "Enter a valid email address",
-          "verificationCodeMustBe6Digits": "Verification code must be 6 digits",
-          "inGameCodeMustBe6Characters": "In-game code must be 6 characters",
-          "invalidEmailAddress": "Invalid email address"
+          "invalidRecoverySessionToken": "Nieprawidłowy token sesji odzyskiwania",
+          "enterAValidEmailAddress": "Wprowadź prawidłowy adres email",
+          "verificationCodeMustBe6Digits": "Kod weryfikacyjny musi mieć 6 cyfr",
+          "inGameCodeMustBe6Characters": "Kod w grze musi mieć 6 znaków",
+          "invalidEmailAddress": "Nieprawidłowy adres email"
         }
       },
       "requestRateLimit": {
@@ -546,16 +546,16 @@
       },
       "shop": {
         "legendCreditProviders": {
-          "review": "review",
+          "review": "recenzja",
           "disputed": "sporne",
           "refunded": "zwrócone",
-          "paid": "paid"
+          "paid": "zapłacone"
         },
         "legendCreditStore": {
           "pending": "Oczekujące"
         },
         "legendUpgradeCheckout": {
-          "legendUpgradeValue1": "Legend upgrade {{value1}}"
+          "legendUpgradeValue1": "Ulepszenie legendy {{value1}}"
         },
         "legend": {
           "legendUltra": "LEGEND ULTRA",
@@ -565,25 +565,25 @@
         },
         "observability": {
           "alarms": {
-            "value1CreatedValue2CheckoutEvents": "{{value1}} created / {{value2}} checkout events",
-            "value1In1h": "{{value1}} in 1h",
-            "value1NowVsValue2Baseline": "{{value1}}% now vs {{value2}}% baseline",
-            "value1Value2In1h": "{{value1}} {{value2}} in 1h",
-            "value1RejectedOrOversizedRequestsIn1h": "{{value1}} rejected or oversized requests in 1h",
-            "value1WebhooksValue2SessionsIn24h": "{{value1}} webhooks / {{value2}} sessions in 24h",
-            "pendingFor15m": "pending for >15m",
-            "value1In30m": "{{value1}} in 30m",
-            "value1ConsentedViewsIn3h": "{{value1}} consented views in 3h",
-            "yesterdayReportRowsValue1": "yesterday report rows={{value1}}",
-            "value1In24h28dMedianValue2": "{{value1}} in 24h; 28d median {{value2}}",
-            "value1Value2Outcomes": "{{value1}}/{{value2}} outcomes",
-            "conditionCleared": "condition cleared"
+            "value1CreatedValue2CheckoutEvents": "{{value1}} utworzono / {{value2}} zdarzeń finalizacji zakupu",
+            "value1In1h": "{{value1}} w ciągu 1h",
+            "value1NowVsValue2Baseline": "{{value1}}% teraz vs {{value2}}% wartość odniesienia",
+            "value1Value2In1h": "{{value1}} {{value2}} w ciągu 1h",
+            "value1RejectedOrOversizedRequestsIn1h": "{{value1}} odrzuconych lub zbyt dużych żądań w ciągu 1 h",
+            "value1WebhooksValue2SessionsIn24h": "{{value1}} webhooków / {{value2}} sesji w ciągu 24 h",
+            "pendingFor15m": "oczekujące >15 min",
+            "value1In30m": "{{value1}} w ciągu 30 min",
+            "value1ConsentedViewsIn3h": "{{value1}} zatwierdzonych wyświetleń w ciągu 3h",
+            "yesterdayReportRowsValue1": "wiersze raportu z wczoraj={{value1}}",
+            "value1In24h28dMedianValue2": "{{value1}} w ciągu 24 h; mediana 28-dniowa {{value2}}",
+            "value1Value2Outcomes": "{{value1}}/{{value2}} wyników",
+            "conditionCleared": "warunek wyczyszczony"
           },
           "record": {
-            "declined": "declined",
+            "declined": "odrzucono",
             "refunded": "zwrócone",
             "disputed": "sporne",
-            "paid": "paid"
+            "paid": "opłacone"
           }
         },
         "ranks": {
@@ -612,14 +612,14 @@
           "eliteToApexUpgrade": "Ulepszenie z Elite do Apex"
         },
         "shop": {
-          "creatorCodesUseLettersNumbersOr": "Creator codes use letters, numbers, _ or -",
-          "usernameMustBeAtLeast3CharactersLong": "Username must be at least 3 characters long",
-          "usernameMustBeAtMost16CharactersLong": "Username must be at most 16 characters long",
-          "usernameMustOnlyContainLettersNumbersUnderscoresAndDots": "Username must only contain letters, numbers, underscores and dots",
-          "giftSenderMustNotBeEmpty": "Gift sender must not be empty",
-          "giftSenderMustBeAtMost32CharactersLong": "Gift sender must be at most 32 characters long",
-          "giftSenderMustOnlyContainLettersNumbersUnderscoresDots": "Gift sender must only contain letters, numbers, underscores, dots and dashes",
-          "giftMessageMustBeAtMost255CharactersLong": "Gift message must be at most 255 characters long"
+          "creatorCodesUseLettersNumbersOr": "Kody twórców mogą składać się z liter, cyfr, _ lub -.",
+          "usernameMustBeAtLeast3CharactersLong": "Nazwa użytkownika musi mieć co najmniej 3 znaki",
+          "usernameMustBeAtMost16CharactersLong": "Nazwa użytkownika może mieć maksymalnie 16 znaków",
+          "usernameMustOnlyContainLettersNumbersUnderscoresAndDots": "Nazwa użytkownika może zawierać tylko litery, cyfry, podkreślenia i kropki",
+          "giftSenderMustNotBeEmpty": "Nadawca prezentu nie może być pusty",
+          "giftSenderMustBeAtMost32CharactersLong": "Nadawca prezentu może mieć maksymalnie 32 znaki",
+          "giftSenderMustOnlyContainLettersNumbersUnderscoresDots": "Nadawca prezentu może zawierać wyłącznie litery, cyfry, podkreślenia, kropki i myślniki",
+          "giftMessageMustBeAtMost255CharactersLong": "Wiadomość prezentu może mieć maksymalnie 255 znaków"
         },
         "stripe": {
           "text6b6tShop": "6b6t-shop"
@@ -627,7 +627,7 @@
       },
       "stats": {
         "playerDiscordEmbed": {
-          "viewStats": "View stats",
+          "viewStats": "Zobacz statystyki",
           "leaderboards": "Rankingi"
         },
         "previewData": {
@@ -641,13 +641,13 @@
       },
       "tebex": {
         "client": {
-          "invalidNumber": "Invalid number"
+          "invalidNumber": "Nieprawidłowy numer"
         },
         "config": {
-          "invalidNumber": "Invalid number"
+          "invalidNumber": "Nieprawidłowa liczba"
         },
         "intent": {
-          "expectedAGameAccountUuid": "Expected a game account UUID"
+          "expectedAGameAccountUuid": "Oczekiwano UUID konta gry"
         }
       }
     }

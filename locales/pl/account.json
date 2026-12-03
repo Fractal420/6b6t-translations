@@ -33,14 +33,14 @@
     "hytaleAccountsPanel": {
       "hytaleAccounts": "Konta Hytale",
       "manageYourHytaleLinksToDiscordNoMinecraftAccount": "Zarządzaj połączeniami Hytale z Discordem. Konto Minecraft nie jest wymagane.",
-      "loadingYourConnection": "Loading your connection…",
-      "hytaleConnectionsAreUnavailablePleaseTryAgainShortly": "Hytale connections are unavailable. Please try again shortly.",
+      "loadingYourConnection": "Ładowanie połączenia…",
+      "hytaleConnectionsAreUnavailablePleaseTryAgainShortly": "Połączenia Hytale są niedostępne. Spróbuj ponownie za chwilę.",
       "tryAgain": "Spróbuj ponownie",
-      "hytaleLinkingIsTemporarilyUnavailablePleaseTryAgainLater": "Hytale linking is temporarily unavailable. Please try again later.",
+      "hytaleLinkingIsTemporarilyUnavailablePleaseTryAgainLater": "Łączenie z Hytale jest tymczasowo niedostępne. Spróbuj ponownie później.",
       "verifyYourEmailAddressToManageHytaleConnections": "Zweryfikuj adres e-mail, aby zarządzać połączeniami Hytale.",
       "toLinkAHytaleAccountRunLinkOnThe": "Aby połączyć konto Hytale, użyj /link na serwerze Hytale i otwórz swój prywatny adres URL łączenia.",
       "newHytaleLinksAreTemporarilyPausedYouCanStill": "Nowe połączenia Hytale są tymczasowo wstrzymane. Nadal możesz zarządzać istniejącymi połączeniami.",
-      "continueToDiscordLinking": "Continue to Discord linking",
+      "continueToDiscordLinking": "Kontynuuj łączenie z Discordem",
       "manageHytaleLinking": "Zarządzaj połączeniami Hytale"
     },
     "logOutButton": {
